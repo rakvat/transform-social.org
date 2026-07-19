@@ -11,6 +11,8 @@ Catchphrases: Die Komplexität und Fragilität kann durch Methoden der Dezentral
 
 [Zine-Format (PDF)](/documents/wirtschaft_faq.pdf)
 
+*Update 2026: Aus heutiger Sicht ist der Text zu sehr auf die Bedürfnisse von Menschen zentriert. Bedürfnisse von nicht menschlichen Tieren oder Ökosystemen kommen nur am Rande vor. Darauf möchte ich mich in einem neuen Text 2026 konzentrieren.*
+
 # Wie funktioniert anarchistische Wirtschaft?
 
 Dieser Text enthält häufig gestellte Fragen zu anarchistischer Wirtschaftsweise und deren Antworten.
@@ -81,8 +83,8 @@ Außerdem ist das Nachdenken und Diskutieren über postkapitalistische Wirtschaf
 ### [Warum brauchen wir eine Wirtschaft?](#warum_wirtschaft)
 
 Wenn du nicht in einer autarken Kommune leben willst, die alles, was sie braucht, selbst produziert, d.h. wenn du Dinge wie das Internet, Schokolade oder Krankenhäuser willst,
-dann ist es notwenidig, sich mit anderen darüber abzuspechen, wie die Verantwortung und der Zugang zu den Gütern und Dienstleistungen verteilt werden sollte.
-Wenn du in einer autarken Kommune leben willst, ist das auch in Ordnung, doch bitte als Dogma für alle.
+dann ist es notwendig, sich mit anderen darüber abzuspechen, wie die Verantwortung und der Zugang zu den Gütern und Dienstleistungen verteilt werden sollte.
+Wenn du in einer autarken Kommune leben willst, ist das auch in Ordnung, doch bitte nicht als Dogma für alle.
 
 ## 1. Merkmale Anarchistischer Wirtschaft
 
@@ -293,7 +295,7 @@ Sie kann aus sich geografisch oder thematisch überschneidenden Netzwerken beste
 
 Einige sozialistische Konzepte plädieren für Produktionsmittel, die sich im Besitz der Arbeitenden befinden und von ihnen kontrolliert werden.
 Dies beinhaltet, dass die Arbeiter\*innen darüber entscheiden, wer das von ihnen Produzierte bekommt.
-Das mag zwar nach erstrebenswertel Selbstorganisation klingen, birgt aber einige Probleme im Zusammenhang mit den anarchistischen Konzepten von Solidarität und Freiheit:
+Das mag zwar nach erstrebenswerter Selbstorganisation klingen, birgt aber einige Probleme im Zusammenhang mit den anarchistischen Konzepten von Solidarität und Freiheit:
 Wenn die Arbeiter\*innen für die Produktion eines wichtigen Infrastrukturgutes wie Transport, Wasser oder Information verantwortlich sind,
 betrifft die Verteilung viele Menschen und daher sollten nicht nur die Arbeiter\*innen, sondern alle Betroffenen mitentscheiden dürfen.
 Wenn nur die Arbeitenden diese Entscheidung treffen könnten, wären sie in der Lage, Macht über andere zu auszuüben,
@@ -348,7 +350,7 @@ Eine anarchistische Wirtschaft, wie sie in diesem Text vorgestellt wird, würde 
 Wir werden wahrscheinlich weniger arbeiten müssen als heute, weil viele Tätigkeiten wie die im Finanzsektor, im Versicherungswesen oder in der Werbung nicht mehr gebraucht werden.
 Andere könnten vereinfacht werden, weil Informationen über Produktionsprozesse offengelegt werden könnten, sodass die Forschung nicht mehr doppelt durchgeführt werden muss.
 Da bisher unbezahlte [Care-Arbeit](#care_arbeit) dann mitgedacht werden wird, kommt dieser Bereich zu den notwendigen Tätigkeiten hinzu.
-Der Umfang der notwendigen Tätigkeiten hängt sowohl von den Bedürfnissen und Entscheidungen der Gemeinschaft ab, in der Sie leben, als auch vom Ausmaß der Umweltschäden, die saniert werden müssen.
+Der Umfang der notwendigen Tätigkeiten hängt sowohl von den Bedürfnissen und Entscheidungen der Gemeinschaft ab, in der wir leben, als auch vom Ausmaß der Umweltschäden, die saniert werden müssen.
 
 <a class="anchor" name="besitz_produktionsmittel"></a>
 ### [Wer besitzt die Produktionsmittel?](#besitz_produktionsmittel)
