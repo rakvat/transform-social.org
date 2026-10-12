@@ -9,7 +9,7 @@ Catchphrases: Bei Beiden geht es darum, wie das Ansetzen bei Beziehungen, das Ve
 
 # Beziehungsweisen
 
-Nachdem ich „Beziehungsweise Anarchie“, ein Manifest zu Beziehungsanarchie von BeA, gelesen hatte, habe ich beschlossen, das oft gelobte Buch „Beziehungsweise Revolution“ von Bini Adamczak zu lesen. Auf der Suche nach Gemeinsamkeiten der Beziehungsweisen und aus anarchistischer Perspektive Erstaunlichem.
+Nachdem ich [„Beziehungsweise Anarchie“, ein Manifest zu Beziehungsanarchie von BeA](/texte/beziehungsanarchie), gelesen hatte, habe ich beschlossen, das oft gelobte Buch „Beziehungsweise Revolution“ von Bini Adamczak zu lesen. Auf der Suche nach Gemeinsamkeiten der Beziehungsweisen und aus anarchistischer Perspektive Erstaunlichem.
 
 Bini nutzt einen wesentlich weiteren Beziehungsbegriff als BeA: Es geht nicht nur um Nahbeziehungen (Freund\*innen und Liebesbeziehungen), sondern auch darum, in welchen Beziehungen Menschen auf gesellschaftlicher Ebene zueinander stehen, und selbst um ökonomische Interaktionen sind Beziehungsweisen. Bei Beiden geht es darum, wie das Ansetzen bei Beziehungen, das Verändern von Beziehungsweisen eine präfigurative Praxis sein kann auf dem Weg in herrschaftsärmere Gesellschaften.
 
