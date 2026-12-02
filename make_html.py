@@ -169,6 +169,14 @@ ALTERNATE_TEXTS = {
     "love": {"de": "texte/liebe/", "en": "texts/love/"},
     "liebe": {"de": "texte/liebe/", "en": "texts/love/"},
     "cci": {"de": "texte/cci/", "en": "texts/cci/"},
+    "more_than_human": {
+        "de": "texte/mehr_als_menschlich/",
+        "en": "texts/more_than_human/"
+    },
+    "mehr_als_menschlich": {
+        "de": "texte/mehr_als_menschlich/",
+        "en": "texts/more_than_human/"
+    },
 }
 
 
