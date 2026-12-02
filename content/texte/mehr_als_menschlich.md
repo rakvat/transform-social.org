@@ -4,7 +4,7 @@ Title: Anarchistische Wirtschaftsformen und die mehr-als-menschliche Perspektive
 Author: Katja
 Type: text
 Tags: Wirtschaft, Klima, Knappheit
-Summary: Sind Überlegungen zu anarchistischen Wirtschaftsformen zu stark auf den Menschen fokusiert? Dieser Text überlegt, was nötig ist, um sicherzustellen, dass die mehr-als-menschliche Perspektive fest im Kern anarchistischer Wirtschaftsentwürfe verankert ist. Dabei geht es sowohl um abstrakte Konzepte wie Weltbilder und Werte als auch um konkrete organisatorische Ansätze.
+Summary: Sind Überlegungen zu anarchistischen Wirtschaftsformen zu stark auf den Menschen fokussiert? Dieser Text überlegt, was nötig ist, um sicherzustellen, dass die mehr-als-menschliche Perspektive fest im Kern anarchistischer Wirtschaftsentwürfe verankert ist. Dabei geht es sowohl um abstrakte Konzepte wie Weltbilder und Werte als auch um konkrete organisatorische Ansätze.
 Catchphrases: Wir könnten argumentieren, dass Solidarität ein Grundwert des Anarchismus ist und sich auch auf Ökosysteme erstreckt.|Menschen können und sollten beispielsweise Verantwortung übernehmen, Flüsse hingegen nicht.|Wenn wir stattdessen den Wert "Verantwortung ohne Herrschaft" in den Mittelpunkt stellen, verschieben wir den Fokus von den Individuen auf die Beziehungen zwischen Menschen und mehr-als-menschlichen Entitäten.|Die mehr-als-menschliche Perspektive liefert ein weiteres gutes Argument gegen Märkte an sich.|Es ist wichtig, dass Gemeinschaften Vertrauen in die getroffenen Entscheidungen entwickeln können.
 
 
