@@ -818,7 +818,7 @@ und die in [Rojava](https://de.wikipedia.org/wiki/Rojava#Wirtschaft) weisen Merk
 Versionen der anarchistischen Ökonomie funktionieren heute in kleineren Gemeinschaften, in Hausprojekten, Arbeitskollektiven,
 und auch in Freund\*innenkreisen (es wird keine Gegenleistung erwartet wenn eine Person der anderen hilft).
 
-Außerdem zeigen [Forschung](https://de.wikipedia.org/wiki/Die_Evolution_der_Kooperation) und [Simulationen](/en/textx/tools/), dass die Konzepte der Kooperation und der anarchistischen Ökonomie solide
+Außerdem zeigen [Forschung](https://de.wikipedia.org/wiki/Die_Evolution_der_Kooperation) und [Simulationen](/en/texts/tools/), dass die Konzepte der Kooperation und der anarchistischen Ökonomie solide
 und praktikabel sind ([Cybernetics and the Viable System Model (VSM)](/en/texts/cybersyn/)).
 All dies ist kein Beweis dafür, dass anarchistisches Wirtschaften funktioniert, sondern unterstützende Hinweise.
 
