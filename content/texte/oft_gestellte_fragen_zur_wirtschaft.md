@@ -11,7 +11,7 @@ Catchphrases: Die Komplexität und Fragilität kann durch Methoden der Dezentral
 
 [Zine-Format (PDF)](/documents/wirtschaft_faq.pdf)
 
-*Update 2026: Aus heutiger Sicht ist der Text zu sehr auf die Bedürfnisse von Menschen zentriert. Bedürfnisse von nicht menschlichen Tieren oder Ökosystemen kommen nur am Rande vor. Darauf möchte ich mich in einem neuen Text 2026 konzentrieren.*
+*Update 2026: Aus heutiger Sicht ist dieses FAQ zu sehr auf die Bedürfnisse von Menschen zentriert. Bedürfnisse von nicht menschlichen Tieren und Ökosystemen kommen nur am Rande vor. Der Text [Anarchistische Wirtschaftsformen und die mehr-als-menschliche Perspektive](/texte/mehr_als_menschlich/) schließt diese Lücke.*
 
 # Wie funktioniert anarchistische Wirtschaft?
 

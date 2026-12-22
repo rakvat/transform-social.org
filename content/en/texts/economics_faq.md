@@ -11,7 +11,7 @@ Catchphrases: The complexity and fragility can be reduced by methods of decentra
 
 [Zine-Format (PDF)](/documents/economics_faq.pdf)
 
-*Update 2026: From today's point of view, this text is too centered on human needs. The needs of non-human animals or ecosystems are addressed only in passing. I intend to focus on this in a new text in 2026.*
+*Update 2026: From today's point of view, this text is too centered on human needs. The needs of non-human animals and ecosystems are addressed only in passing. The text [Anarchist Economies and the More-than-Human Perspective](/en/texts/more_than_human/) closes this gap.*
 
 # Anarchist Economics FAQ
 
