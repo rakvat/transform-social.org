@@ -539,7 +539,7 @@ the interest of the people they represent.
 ### 5.6. Coexistence of Multiple Approaches
 
 The ideas of decentralization and diversity of ways of living as well as economic systems have a
-long tradition in anarchist thinking (e.g. synthetic anarchism, the international federation of
+long tradition in anarchist thinking (e.g. synthesist anarchism, the international federation of
 anarchists, or bolo'bolo). It is colonial thinking to assume one way of living and organizing fits
 everyone or one central unit can decide about the needs of everyone. As anarchists, we should not
 try to present a system with the pretension of being the right system for everyone. Some people

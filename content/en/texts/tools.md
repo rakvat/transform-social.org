@@ -303,8 +303,8 @@ decision.
 
 In CyberSyn the OpsRoom was built with the idea to present the aggregated information and
 discuss. In project CyberFolk they also envisioned a tool called Algedonic Meter which should have
-been able to collect real-time feedback on current political matters from the people using a good-to-
-bad scale. Today, there are still security concerns related to electronic voting systems. In future
+been able to collect real-time feedback on current political matters from the people using a
+good-to-bad scale. Today, there are still security concerns related to electronic voting systems. In future
 societies, there might be fewer reasons to manipulate votes and fewer reasons for the necessity of
 accurate votes as the exchange of arguments and the respect for opinions and concerns from
 minority groups are more important than vote counts. There are existing tools for discussion and
@@ -459,7 +459,7 @@ dynamically adapt.
 ### Panarchy
 
 The ideas of decentrality and diversity of ways of living and economic systems have a long tradition
-in anarchist thinking (e.g. synthetic anarchism, the international federation of anarchists, or
+in anarchist thinking (e.g. synthesist anarchism, the international federation of anarchists, or
 bolo'bolo). As an anarchist and also as a white person, I should not try to present a system which the
 pretension of being the right system for everyone. Some people might prefer to be ruled or to live in
 competitive economies.
